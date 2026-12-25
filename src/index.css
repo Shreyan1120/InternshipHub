@@ -1,0 +1,92 @@
+/* =========================================================
+   InternShipHub — Global Design Tokens & Base Reset
+   Primary palette:
+   - Ice Silver:     #DDE3E8
+   - Deep Aubergine: #3A0F34
+   - Marigold:       #EAAA00
+========================================================= */
+
+:root {
+  --ice: #dde3e8;
+  --ice-light: #f2f4f5;
+  --ice-deep: #d6d9db;
+  --grid-line: #c7cdd1;
+  --grid-line-strong: #b4bbc0;
+  --neutral-muted: #e2e4e6;
+  --aubergine: #3a0f34;
+  --aubergine-deep: #240720;
+  --aubergine-ink: #2a0a26;
+  --aubergine-line: #c7cdd1;
+  --aubergine-line-strong: #b4bbc0;
+  --aubergine-muted: rgba(58, 15, 52, 0.72);
+  --marigold: #eaaa00;
+  --marigold-bright: #ffb81c;
+  --marigold-ember: #f07c00;
+  --font-sans: "Helvetica Neue", "Neue Haas Grotesk Display Pro", "Segoe UI", Arial, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--ice);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--ice);
+  color: var(--aubergine);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.micro-label {
+  font-size: 10.5px;
+  line-height: 1.55;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: rgba(58, 15, 52, 0.82);
+}
+
+.mono-index {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
